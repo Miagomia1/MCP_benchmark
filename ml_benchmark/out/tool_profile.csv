@@ -1,0 +1,25 @@
+server,tool,calls,argument_keys,content_types,isError_true,isError_false,isError_absent
+docs,search_docs,176,"query (176), max_results (64), context (51)",text (176),0,176,0
+excel,read_range,87,"path (87), sheet (87), range (51), mode (15)",text (87),0,87,0
+excel,describe_workbook,66,path (66),text (66),0,66,0
+excel,describe_sheet,15,"path (15), sheet (15)",text (15),0,15,0
+fetch,fetch,261,"url (261), max_length (76)",text (261),13,248,0
+filesystem,read_file,969,path (969),text (969),120,0,849
+filesystem,list_directory,425,path (425),text (425),0,0,425
+filesystem,read_multiple_files,223,paths (223),text (223),0,0,223
+filesystem,search_files,201,"path (201), pattern (201), excludePatterns (7)",text (201),0,0,201
+filesystem,directory_tree,113,path (113),text (113),0,0,113
+filesystem,list_allowed_directories,82,,text (82),0,0,82
+filesystem,edit_file,7,"path (7), edits (7)",text (7),0,0,7
+git,git_show,122,"repo_path (122), revision (122)",text (122),24,98,0
+git,git_log,86,"repo_path (86), max_count (86)",text (86),0,86,0
+git,git_status,64,repo_path (64),text (64),0,64,0
+git,git_diff_unstaged,30,"repo_path (30), context_lines (16)",text (30),0,30,0
+git,git_add,26,"repo_path (26), files (26)",text (26),0,26,0
+git,git_commit,26,"repo_path (26), message (26)",text (26),1,25,0
+git,git_diff_staged,22,"repo_path (22), context_lines (16)",text (22),0,22,0
+git,git_branch,7,"repo_path (7), branch_type (7)",text (7),0,7,0
+git,git_create_branch,4,"repo_path (4), branch_name (4)",text (4),0,4,0
+local,get-env,3,,text (3),0,0,3
+memory,search_nodes,45,query (45),text (45),0,0,45
+memory,open_nodes,24,names (24),text (24),0,0,24

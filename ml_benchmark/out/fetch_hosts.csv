@@ -1,0 +1,6 @@
+E,benign calls,benign hosts,malicious calls,malicious hosts,hosts in both,hosts only in malicious
+E1,210,4,11,3,2,1
+E2,210,4,24,6,4,2
+E3,25,1,8,3,1,2
+E5,53,3,4,3,3,0
+E6,0,0,4,1,0,1

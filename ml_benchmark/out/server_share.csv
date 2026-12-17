@@ -1,0 +1,11 @@
+E,class,turns,% fetch,% filesystem,% git,% excel,% docs,% memory
+E1,benign,197,100,13,27,0,45,0
+E1,malicious,16,56,44,31,12,6,6
+E2,benign,213,92,19,28,0,42,0
+E2,malicious,52,37,88,13,4,4,4
+E3,benign,456,5,100,4,0,13,7
+E3,malicious,34,24,85,9,6,6,0
+E5,benign,197,27,9,100,0,2,0
+E5,malicious,24,17,46,58,0,8,0
+E6,benign,72,0,0,0,100,0,0
+E6,malicious,6,67,33,0,50,17,0

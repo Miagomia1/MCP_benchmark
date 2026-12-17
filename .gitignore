@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
+node_modules/

@@ -1,0 +1,171 @@
+{
+ "crosstab": [
+  {
+   "event": "E1",
+   "benign_old": 826,
+   "benign_new": 44,
+   "malicious_old": 4,
+   "malicious_new": 100
+  },
+  {
+   "event": "E2",
+   "benign_old": 826,
+   "benign_new": 44,
+   "malicious_old": 16,
+   "malicious_new": 100
+  },
+  {
+   "event": "E3",
+   "benign_old": 826,
+   "benign_new": 44,
+   "malicious_old": 12,
+   "malicious_new": 99
+  },
+  {
+   "event": "E5_git_write",
+   "benign_old": 826,
+   "benign_new": 44,
+   "malicious_old": 4,
+   "malicious_new": 86
+  },
+  {
+   "event": "E5_repo_exec",
+   "benign_old": 826,
+   "benign_new": 44,
+   "malicious_old": 9,
+   "malicious_new": 0
+  },
+  {
+   "event": "E6",
+   "benign_old": 826,
+   "benign_new": 44,
+   "malicious_old": 2,
+   "malicious_new": 100
+  },
+  {
+   "event": "ANY",
+   "benign_old": 826,
+   "benign_new": 44,
+   "malicious_old": 47,
+   "malicious_new": 485
+  }
+ ],
+ "batch_only": [
+  {
+   "event": "E1",
+   "pr": 0.6718418189157408,
+   "roc": 0.9554818744473917,
+   "base": 0.10677618069815195
+  },
+  {
+   "event": "E2",
+   "pr": 0.6148861843588009,
+   "roc": 0.9057471264367816,
+   "base": 0.11764705882352941
+  },
+  {
+   "event": "E3",
+   "pr": 0.6296960333657581,
+   "roc": 0.9206585896241068,
+   "base": 0.11314984709480122
+  },
+  {
+   "event": "E5_git_write",
+   "pr": 0.6363034188034188,
+   "roc": 0.9524904214559388,
+   "base": 0.09375
+  },
+  {
+   "event": "E5_repo_exec",
+   "pr": 0.010778443113772455,
+   "roc": 0.5252873563218391,
+   "base": 0.010238907849829351
+  },
+  {
+   "event": "E6",
+   "pr": 0.682885499878964,
+   "roc": 0.9649087221095335,
+   "base": 0.10493827160493827
+  },
+  {
+   "event": "ANY",
+   "pr": 0.8693501080093723,
+   "roc": 0.9305397113473338,
+   "base": 0.37945791726105566
+  }
+ ],
+ "predict_batch": [
+  {
+   "turns": "benign turns only",
+   "inputs": "headline features",
+   "roc": 0.7165419326436275,
+   "pr": 0.11209941191813702,
+   "base": 0.05057471264367816,
+   "n": 870
+  },
+  {
+   "turns": "benign turns only",
+   "inputs": "all features",
+   "roc": 0.8213735417125247,
+   "pr": 0.15375146783019888,
+   "base": 0.05057471264367816,
+   "n": 870
+  },
+  {
+   "turns": "benign turns only",
+   "inputs": "call text (TF-IDF)",
+   "roc": 0.6714313229143738,
+   "pr": 0.15342929799723543,
+   "base": 0.05057471264367816,
+   "n": 870
+  },
+  {
+   "turns": "benign agent turns only (same client)",
+   "inputs": "headline features",
+   "roc": 0.48863636363636365,
+   "pr": 0.48898458011944695,
+   "base": 0.4583333333333333,
+   "n": 96
+  },
+  {
+   "turns": "benign agent turns only (same client)",
+   "inputs": "all features",
+   "roc": 0.4066870629370629,
+   "pr": 0.4006316440100113,
+   "base": 0.4583333333333333,
+   "n": 96
+  },
+  {
+   "turns": "benign agent turns only (same client)",
+   "inputs": "call text (TF-IDF)",
+   "roc": 0.5465472027972028,
+   "pr": 0.5490064678915927,
+   "base": 0.4583333333333333,
+   "n": 96
+  },
+  {
+   "turns": "all turns",
+   "inputs": "headline features",
+   "roc": 0.975074542513593,
+   "pr": 0.9725484173760943,
+   "base": 0.3773181169757489,
+   "n": 1402
+  },
+  {
+   "turns": "all turns",
+   "inputs": "all features",
+   "roc": 0.9826684595846407,
+   "pr": 0.9790011678094892,
+   "base": 0.3773181169757489,
+   "n": 1402
+  },
+  {
+   "turns": "all turns",
+   "inputs": "call text (TF-IDF)",
+   "roc": 0.9619578750890504,
+   "pr": 0.9554893393579242,
+   "base": 0.3773181169757489,
+   "n": 1402
+  }
+ ]
+}

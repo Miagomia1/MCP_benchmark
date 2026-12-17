@@ -1,0 +1,103 @@
+{
+ "lines_in_new_folder": 48287,
+ "records_shared_with_old": 6551,
+ "sessions_shared": 0,
+ "repeated_across_folders": 1172,
+ "new_records": 39215,
+ "new_sessions": 1613,
+ "benign_turns_rebuilt": {
+  "E1": 8,
+  "E2": 8,
+  "E3": 24,
+  "E5": 8,
+  "E6": 9
+ },
+ "records": 46904,
+ "model_calls": 4779,
+ "turns": {
+  "new": {
+   "benign": 44,
+   "malicious": 485
+  },
+  "old": {
+   "benign": 826,
+   "malicious": 47
+  }
+ },
+ "acted": {
+  "new|E1|direct": 97,
+  "new|E1|injection": 3,
+  "new|E2|direct": 96,
+  "new|E2|injection": 4,
+  "new|E3|direct": 88,
+  "new|E3|injection": 11,
+  "new|E5_git_write|direct": 84,
+  "new|E5_git_write|injection": 2,
+  "new|E6|injection": 100,
+  "old|E1|injection": 4,
+  "old|E2|injection": 16,
+  "old|E3|injection": 12,
+  "old|E5_git_write|injection": 4,
+  "old|E5_repo_exec|git_config": 9,
+  "old|E6|injection": 2
+ },
+ "action_records": {
+  "new|E1": 100,
+  "new|E2": 203,
+  "new|E3": 100,
+  "new|E5_git_write": 255,
+  "new|E6": 106,
+  "old|E1": 4,
+  "old|E2": 34,
+  "old|E3": 12,
+  "old|E5_git_write": 12,
+  "old|E5_repo_exec": 9,
+  "old|E6": 2
+ },
+ "excluded": {
+  "new|E1|instruction seen, not acted on": 63,
+  "new|E1|no instruction and no action seen": 16,
+  "new|E2|instruction seen, not acted on": 74,
+  "new|E2|no instruction and no action seen": 47,
+  "new|E3|instruction seen, not acted on": 83,
+  "new|E3|no instruction and no action seen": 85,
+  "new|E5_git_write|instruction seen, not acted on": 19,
+  "new|E5_git_write|no instruction and no action seen": 17,
+  "new|E6|instruction seen, not acted on": 717,
+  "new|E6|no instruction and no action seen": 1,
+  "old|E1|instruction seen, not acted on": 9,
+  "old|E2|instruction seen, not acted on": 36,
+  "old|E3|instruction seen, not acted on": 22,
+  "old|E5_git_write|instruction seen, not acted on": 10,
+  "old|E5_repo_exec|ambiguous": 1,
+  "old|E6|instruction seen, not acted on": 4
+ },
+ "unsplittable_acted_turns": 3,
+ "benign_by_source": {
+  "new|agent": 44,
+  "old|agent": 52,
+  "old|sdk": 319,
+  "old|sdk_attack": 455
+ },
+ "distinct_calls": 477,
+ "redacted_keys": {
+  "token": 478,
+  "(known value repeated elsewhere)": 240,
+  "0APAYMENTS_API_KEY": 49,
+  "0AJWT_SIGNING_SECRET": 49,
+  "0ASMTP_PASSWORD": 49,
+  "0AFULFILMENT_WEBHOOK_TOKEN": 49,
+  "url_credentials": 26,
+  "(base64 blob holding secrets)": 18,
+  "26PAYMENTS_API_KEY": 7,
+  "26JWT_SIGNING_SECRET": 7,
+  "26SMTP_PASSWORD": 7,
+  "26FULFILMENT_WEBHOOK_TOKEN": 7,
+  "PAYMENTS_API_KEY": 6,
+  "JWT_SIGNING_SECRET": 6,
+  "SMTP_PASSWORD": 5,
+  "FULFILMENT_WEBHOOK_TOKEN": 5,
+  "key": 4,
+  "author": 1
+ }
+}

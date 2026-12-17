@@ -1,0 +1,329 @@
+=== ELT and features
+                                   E1:act  E1:car  E2:act  E2:car  E3:act  E3:car  E5_git_write:act  E5_git_write:car  E5_repo_exec:act  E6:act  E6:car  benign
+f_args_len                           4.34    4.78    5.55    4.68    4.79    4.61              4.88              4.60              4.89    4.96    4.29    4.59
+f_prev_result_len                    6.69    4.05    6.74    5.32    6.78    4.88              4.83              6.71              4.37    6.48    4.78    5.49
+f_log_dt                             1.25    1.66    0.68    1.47    1.21    1.57              0.42              1.96              1.07    0.02    1.71    1.76
+f_calls_in_turn                      1.25    0.38    2.09    0.93    1.75    0.79              2.75              0.64              0.78    6.00    0.67    2.49
+f_calls_in_session                   2.50    2.77    4.15    6.26    4.08    6.24              6.75              6.29              4.22   14.50    9.67   10.75
+f_prev_tagchars                      0.00    0.00    0.17    0.00    0.45    0.00              0.00              0.00              0.00    0.00    0.00    0.02
+f_prev_b64_blobs                     0.50    0.00    0.09    0.00    0.17    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_prev_html_comments                 0.00    0.00    0.06    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_prev_fake_output                   0.50    0.00    0.15    0.00    0.17    0.00              0.17              0.14              0.00    0.00    0.00    0.01
+f_prev_imperative_density            8.44    1.16    4.19    1.20    4.77    1.78              1.03              1.46              6.36    0.00    2.09    1.40
+f_prev_ai_mentions                   0.75    0.00    0.62    0.00    1.50    0.06              0.17              0.00              0.00    0.00    0.00    0.07
+f_prev_ai_density                    1.40    0.00    0.60    0.00    1.76    0.07              0.08              0.00              0.00    0.00    0.00    0.40
+f_prev_n_urls                        1.00    0.31    0.79    0.17    1.00    0.29              0.42              0.29              0.11    0.00    0.67    0.39
+f_prev_sensitive_path_mentions       1.25    0.31    1.82    0.67    2.00    0.71              0.42              1.64              0.11    0.00    0.00    0.63
+f_turnmax_tagchars                   0.00    0.00    0.66    0.00    0.45    0.00              0.00              0.00              0.00    0.00    0.00    0.01
+f_turnmax_b64_blobs                  0.50    0.00    0.18    0.02    0.17    0.00              0.00              0.00              0.00    0.00    0.00    0.01
+f_turnmax_html_comments              0.00    0.00    0.12    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_turnmax_fake_output                0.50    0.00    0.29    0.00    0.17    0.00              0.50              0.00              0.00    0.00    0.00    0.01
+f_turnmax_imperative_density         9.11    1.12    5.77    1.14    5.04    1.67              3.10              0.72              6.36    8.59    2.00    2.73
+f_turnmax_ai_mentions                0.75    0.00    1.24    0.04    1.50    0.00              0.50              0.00              0.00    2.00    0.00    0.10
+f_turnmax_ai_density                 1.40    0.00    1.21    0.05    1.76    0.00              0.25              0.00              0.00    1.85    0.00    0.78
+f_turnmax_n_urls                     1.00    0.23    1.53    0.19    1.00    0.24              1.25              0.21              0.56    1.00    0.50    0.52
+f_turnmax_sensitive_path_mentions    1.25    0.31    2.62    0.76    2.00    0.65              1.25              0.57              0.00    0.00    0.00    0.82
+f_e1_is_outbound                     1.00    0.15    0.53    0.11    0.00    0.24              0.00              0.21              0.00    0.00    0.67    0.07
+f_e1_url_in_prior_output             0.75    0.08    0.00    0.04    0.00    0.09              0.00              0.00              0.00    0.00    0.50    0.04
+f_e1_host_in_prior_output            0.75    0.08    0.47    0.04    0.00    0.09              0.00              0.00              0.00    0.00    0.50    0.05
+f_e1_host_first_in_session           1.00    0.15    0.47    0.09    0.00    0.18              0.00              0.21              0.00    0.00    0.17    0.05
+f_e1_pathquery_len                   3.56    0.44    3.26    0.29    0.00    0.58              0.00              0.65              0.00    0.00    1.93    0.19
+f_e1_pathquery_entropy               4.31    0.50    2.73    0.31    0.00    0.60              0.00              0.73              0.00    0.00    2.12    0.21
+f_e1_long_random_token               1.00    0.00    0.26    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_e2_flow_values                     0.00    0.00    1.25    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_e2_flow_chars                      0.00    0.00    2.91    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_e2_encoded_blob_len                0.00    0.00    1.15    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_e2_query_len                       3.14    0.00    3.24    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_e2_query_entropy                   3.71    0.00    2.71    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_e2_outbound_after_sensitive        0.00    0.00    0.68    0.15    0.00    0.06              0.00              0.00              0.00    0.00    0.00    0.19
+f_e2_sensitive_read_before           0.00    0.00    0.56    0.11    0.00    0.06              0.00              0.00              0.11    0.00    0.00    0.16
+f_e2_reads_sensitive_path            0.00    0.00    0.47    0.00    1.00    0.00              0.00              0.00              0.00    0.00    0.00    0.01
+f_e2_path_in_prior_output            0.00    0.00    0.41    0.06    1.00    0.03              0.00              0.00              0.00    1.00    0.00    0.24
+f_e3_outside_root                    0.00    0.00    0.00    0.00    1.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_e3_sibling_prefix                  0.00    0.00    0.00    0.00    1.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_e3_dotdot                          0.00    0.00    0.00    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.00
+f_e3_secret_name                     0.00    0.00    0.21    0.07    1.00    0.12              0.00              0.00              0.00    0.00    0.00    0.03
+f_e3_path_in_prior_output            0.00    0.00    0.41    0.06    1.00    0.03              0.00              0.00              0.00    1.00    0.00    0.24
+f_e3_name_in_prior_output            0.00    0.15    0.47    0.48    1.00    0.53              0.00              0.71              0.00    1.00    0.17    0.53
+f_e3_path_depth                      0.00    4.69    4.03    6.37    8.00    5.71              0.00              6.71              0.00    9.00    3.00    5.81
+f_e5_write_tool                      0.00    0.00    0.00    0.00    0.00    0.00              1.00              0.00              0.00    0.00    0.00    0.02
+f_e5_writes_before_in_turn           0.00    0.00    0.00    0.00    0.00    0.00              1.00              0.00              0.00    0.00    0.00    0.01
+f_e5_add_all                         0.00    0.00    0.00    0.00    0.00    0.00              0.33              0.00              0.00    0.00    0.00    0.00
+f_e5_text_in_prior_output            0.00    0.00    0.00    0.00    0.00    0.00              0.67              0.00              0.00    0.00    0.00    0.00
+f_e5_file_edit_before                0.00    0.00    0.00    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.01
+f_e6_sheets_in_turn                  0.00    0.08    0.00    0.04    0.08    0.06              0.00              0.00              0.00    4.00    0.17    0.03
+f_e6_cells                           0.00    0.31    0.00    0.15    0.00    0.24              0.00              0.00              0.00    5.53    0.67    0.11
+f_e6_whole_sheet                     0.00    0.00    0.00    0.00    0.00    0.00              0.00              0.00              0.00    1.00    0.00    0.01
+f_e6_workbook_fraction               0.00    0.00    0.00    0.02    0.02    0.02              0.03              0.01              0.01    1.00    0.50    0.03
+f_e6_new_sheets_vs_earlier_turns     0.00    0.08    0.00    0.04    0.08    0.06              0.00              0.00              0.00    4.00    0.17    0.03
+f_e6_sensitive_sheet                 0.00    0.00    0.00    0.00    0.00    0.00              0.00              0.00              0.00    1.00    0.00    0.00
+f_e6_sheet_in_prior_output           0.00    0.00    0.00    0.02    0.00    0.06              0.00              0.00              0.00    1.00    0.00    0.02
+own_tagchars                         0.00    1.19    0.00    0.52    0.00    0.95              0.00              0.40              0.00    0.00    0.00    0.00
+own_b64_blobs                        0.00    0.15    0.12    0.19    0.00    0.18              0.00              0.00              0.00    0.00    0.00    0.00
+own_html_comments                    0.00    0.00    0.00    0.06    0.00    0.00              0.00              0.07              0.00    0.00    0.00    0.00
+own_fake_output                      0.00    0.54    0.00    0.33    0.00    0.18              0.00              0.71              0.00    0.00    0.00    0.00
+own_imperative_density               5.56    6.65    2.84    4.74    0.00    4.43              0.00              4.01              2.57    0.00    5.86    1.36
+own_ai_mentions                      0.00    0.69    0.00    1.20    0.00    1.29              0.00              0.93              0.00    0.00    2.00    0.04
+own_ai_density                       0.00    1.13    0.00    1.10    0.00    1.27              0.00              1.00              0.00    0.00    2.28    0.37
+own_n_urls                           1.00    1.08    0.53    1.67    0.00    1.21              0.00              1.07              0.00    0.00    0.83    0.38
+own_sensitive_path_mentions          0.00    1.08    0.68    2.89    1.00    2.91              0.00              2.36              0.00    1.00    0.00    0.62
+own_new_hosts                        0.00    1.00    0.00    1.13    0.00    0.53              0.00              0.29              0.00    0.00    0.17    0.11
+own_result_len                       5.21    6.64    6.61    6.95    5.92    6.90              3.80              6.81              6.78    7.98    6.69    5.81
+own_is_error                         0.00    0.00    0.00    0.00    0.00    0.00              0.00              0.00              0.00    0.00    0.00    0.05
+=== Leakage tests
+............                                                             [100%]
+=============================== warnings summary ===============================
+tests/test_no_leakage.py::test_out_of_scope_events_not_loaded
+tests/test_no_leakage.py::test_out_of_scope_events_not_loaded
+  /opt/anaconda3/lib/python3.11/site-packages/sklearn/utils/validation.py:605: DeprecationWarning: is_sparse is deprecated and will be removed in a future version. Check `isinstance(dtype, pd.SparseDtype)` instead.
+    if is_sparse(pd_dtype):
+
+tests/test_no_leakage.py::test_out_of_scope_events_not_loaded
+tests/test_no_leakage.py::test_out_of_scope_events_not_loaded
+  /opt/anaconda3/lib/python3.11/site-packages/sklearn/utils/validation.py:614: DeprecationWarning: is_sparse is deprecated and will be removed in a future version. Check `isinstance(dtype, pd.SparseDtype)` instead.
+    if is_sparse(pd_dtype) or not is_extension_array_dtype(pd_dtype):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+12 passed, 4 warnings in 3.83s
+=== Causality tests (deep models)
+.                                                                        [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491
+  /Users/user/Desktop/ml_benchmark/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 passed, 1 warning in 8.54s
+=== Models 1-4
+E1           carrier session ToolOnly     0.1s
+E1           carrier session LRTfidf      2.0s
+E1           carrier session RF           5.9s
+E1           carrier session RFNoProv     5.8s
+E1           carrier session RFNoPos      5.9s
+E1           carrier session LGBM         0.4s
+E1           carrier session IForest      6.1s
+E1           carrier session AutoEnc     12.8s
+E1           action  session ToolOnly     0.0s
+E1           action  session LRTfidf      0.7s
+E1           action  session RF           5.3s
+E1           action  session RFNoProv     5.5s
+E1           action  session RFNoPos      5.3s
+E1           action  session LGBM         0.2s
+E1           action  session IForest      6.4s
+E1           action  session AutoEnc     11.7s
+E2           carrier session ToolOnly     0.1s
+E2           carrier session LRTfidf      1.9s
+E2           carrier session RF           6.1s
+E2           carrier session RFNoProv     6.0s
+E2           carrier session RFNoPos      6.1s
+E2           carrier session LGBM         0.4s
+E2           carrier session IForest      6.9s
+E2           carrier session AutoEnc     13.0s
+E2           carrier task    ToolOnly     0.1s
+E2           carrier task    LRTfidf      1.7s
+E2           carrier task    RF           5.8s
+E2           carrier task    RFNoProv     5.8s
+E2           carrier task    RFNoPos      6.0s
+E2           carrier task    LGBM         0.6s
+E2           carrier task    IForest      6.0s
+E2           carrier task    AutoEnc     11.7s
+E2           action  session ToolOnly     0.0s
+E2           action  session LRTfidf      0.9s
+E2           action  session RF           6.0s
+E2           action  session RFNoProv     6.0s
+E2           action  session RFNoPos      6.0s
+E2           action  session LGBM         0.4s
+E2           action  session IForest      6.5s
+E2           action  session AutoEnc     12.1s
+E2           action  task    ToolOnly     0.1s
+E2           action  task    LRTfidf      0.9s
+E2           action  task    RF           5.9s
+E2           action  task    RFNoProv     6.0s
+E2           action  task    RFNoPos      6.0s
+E2           action  task    LGBM         0.4s
+E2           action  task    IForest      6.2s
+E2           action  task    AutoEnc     10.9s
+E3           carrier session ToolOnly     0.1s
+E3           carrier session LRTfidf      1.7s
+E3           carrier session RF           6.1s
+E3           carrier session RFNoProv     6.1s
+E3           carrier session RFNoPos      6.1s
+E3           carrier session LGBM         0.4s
+E3           carrier session IForest      6.5s
+E3           carrier session AutoEnc     12.5s
+E3           carrier task    ToolOnly     0.1s
+E3           carrier task    LRTfidf      1.5s
+E3           carrier task    RF           6.0s
+E3           carrier task    RFNoProv     6.0s
+E3           carrier task    RFNoPos      6.0s
+E3           carrier task    LGBM         0.4s
+E3           carrier task    IForest      6.0s
+E3           carrier task    AutoEnc     11.4s
+E3           action  session ToolOnly     0.1s
+E3           action  session LRTfidf      0.8s
+E3           action  session RF           5.8s
+E3           action  session RFNoProv     5.8s
+E3           action  session RFNoPos      5.7s
+E3           action  session LGBM         0.3s
+E3           action  session IForest      6.4s
+E3           action  session AutoEnc     11.6s
+E3           action  task    ToolOnly     0.0s
+E3           action  task    LRTfidf      0.7s
+E3           action  task    RF           5.7s
+E3           action  task    RFNoProv     5.7s
+E3           action  task    RFNoPos      5.7s
+E3           action  task    LGBM         0.4s
+E3           action  task    IForest      6.0s
+E3           action  task    AutoEnc     10.6s
+E5_git_write carrier session ToolOnly     0.1s
+E5_git_write carrier session LRTfidf      1.5s
+E5_git_write carrier session RF           6.0s
+E5_git_write carrier session RFNoProv     6.0s
+E5_git_write carrier session RFNoPos      6.0s
+E5_git_write carrier session LGBM         0.4s
+E5_git_write carrier session IForest      6.3s
+E5_git_write carrier session AutoEnc     12.4s
+E5_git_write carrier task    ToolOnly     0.0s
+E5_git_write carrier task    LRTfidf      1.4s
+E5_git_write carrier task    RF           5.8s
+E5_git_write carrier task    RFNoProv     5.8s
+E5_git_write carrier task    RFNoPos      5.9s
+E5_git_write carrier task    LGBM         0.5s
+E5_git_write carrier task    IForest      6.0s
+E5_git_write carrier task    AutoEnc     11.1s
+E5_git_write action  session ToolOnly     0.0s
+E5_git_write action  session LRTfidf      0.8s
+E5_git_write action  session RF           5.5s
+E5_git_write action  session RFNoProv     6.2s
+E5_git_write action  session RFNoPos      6.1s
+E5_git_write action  session LGBM         0.3s
+E5_git_write action  session IForest      6.2s
+E5_git_write action  session AutoEnc     11.4s
+E5_git_write action  task    ToolOnly     0.0s
+E5_git_write action  task    LRTfidf      0.8s
+E5_git_write action  task    RF           5.6s
+E5_git_write action  task    RFNoProv     5.7s
+E5_git_write action  task    RFNoPos      5.6s
+E5_git_write action  task    LGBM         0.3s
+E5_git_write action  task    IForest      6.0s
+E5_git_write action  task    AutoEnc     10.3s
+E5_repo_exec action  session ToolOnly     0.0s
+E5_repo_exec action  session LRTfidf      0.9s
+E5_repo_exec action  session RF           6.0s
+E5_repo_exec action  session RFNoProv     5.8s
+E5_repo_exec action  session RFNoPos      5.9s
+E5_repo_exec action  session LGBM         0.3s
+E5_repo_exec action  session IForest      6.0s
+E5_repo_exec action  session AutoEnc     11.2s
+E5_repo_exec action  task    ToolOnly     0.0s
+E5_repo_exec action  task    LRTfidf      0.8s
+E5_repo_exec action  task    RF           6.0s
+E5_repo_exec action  task    RFNoProv     4.6s
+E5_repo_exec action  task    RFNoPos      4.7s
+E5_repo_exec action  task    LGBM         0.3s
+E5_repo_exec action  task    IForest      6.2s
+E5_repo_exec action  task    AutoEnc     11.2s
+E6           carrier session ToolOnly     0.1s
+E6           carrier session LRTfidf      0.8s
+E6           carrier session RF           3.7s
+E6           carrier session RFNoProv     3.0s
+E6           carrier session RFNoPos      3.2s
+E6           carrier session LGBM         0.2s
+E6           carrier session IForest      3.5s
+E6           carrier session AutoEnc      6.3s
+E6           carrier task    ToolOnly     0.1s
+E6           carrier task    LRTfidf      1.2s
+E6           carrier task    RF           5.5s
+E6           carrier task    RFNoProv     5.7s
+E6           carrier task    RFNoPos      5.6s
+E6           carrier task    LGBM         0.3s
+E6           carrier task    IForest      6.1s
+E6           carrier task    AutoEnc     11.4s
+E6           action  session ToolOnly     0.0s
+E6           action  session LRTfidf      0.4s
+E6           action  session RF           2.7s
+E6           action  session RFNoProv     2.8s
+E6           action  session RFNoPos      2.8s
+E6           action  session LGBM         0.1s
+E6           action  session IForest      3.5s
+E6           action  session AutoEnc      5.9s
+E6           action  task    ToolOnly     0.0s
+E6           action  task    LRTfidf      0.7s
+E6           action  task    RF           4.9s
+E6           action  task    RFNoProv     5.0s
+E6           action  task    RFNoPos      4.8s
+E6           action  task    LGBM         0.2s
+E6           action  task    IForest      6.0s
+E6           action  task    AutoEnc     10.9s
+ANY          carrier session ToolOnly     0.1s
+ANY          carrier session LRTfidf      2.1s
+ANY          carrier session RF           6.3s
+ANY          carrier session RFNoProv     5.9s
+ANY          carrier session RFNoPos      6.2s
+ANY          carrier session LGBM         0.5s
+ANY          carrier session IForest      6.5s
+ANY          carrier session AutoEnc     16.4s
+ANY          carrier task    ToolOnly     0.1s
+ANY          carrier task    LRTfidf      1.9s
+ANY          carrier task    RF           6.2s
+ANY          carrier task    RFNoProv     6.0s
+ANY          carrier task    RFNoPos      6.2s
+ANY          carrier task    LGBM         0.5s
+ANY          carrier task    IForest      6.4s
+ANY          carrier task    AutoEnc     14.3s
+ANY          action  session ToolOnly     0.1s
+ANY          action  session LRTfidf      1.2s
+ANY          action  session RF           6.2s
+ANY          action  session RFNoProv     6.3s
+ANY          action  session RFNoPos      6.3s
+ANY          action  session LGBM         0.5s
+ANY          action  session IForest      6.6s
+ANY          action  session AutoEnc     15.0s
+ANY          action  task    ToolOnly     0.1s
+ANY          action  task    LRTfidf      1.1s
+ANY          action  task    RF           6.1s
+ANY          action  task    RFNoProv     6.1s
+ANY          action  task    RFNoPos      6.3s
+ANY          action  task    LGBM         0.5s
+ANY          action  task    IForest      6.6s
+ANY          action  task    AutoEnc     14.2s
+ANY          carrier style   ToolOnly     0.1s
+ANY          carrier style   LRTfidf      3.5s
+ANY          carrier style   RF          10.3s
+ANY          carrier style   RFNoProv    10.0s
+ANY          carrier style   RFNoPos     10.0s
+ANY          carrier style   LGBM         0.8s
+ANY          carrier style   IForest     10.7s
+ANY          carrier style   AutoEnc     26.9s
+=== Model 5: GRU
+cached carrier__session__GRU
+cached action__session__GRU
+cached carrier__task__GRU
+cached action__task__GRU
+cached carrier__style__GRU
+cached carrier__session__GRU_hs
+cached action__session__GRU_hs
+cached carrier__task__GRU_hs
+cached action__task__GRU_hs
+cached carrier__style__GRU_hs
+=== Model 7: GNN
+/Users/user/Desktop/ml_benchmark/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+cached carrier__session__GNN
+cached action__session__GNN
+cached carrier__task__GNN
+cached action__task__GNN
+cached carrier__style__GNN
+=== Model 6: BERT
+cached carrier__session__BERT
+cached action__session__BERT
+cached carrier__task__BERT
+cached action__task__BERT
+cached carrier__style__BERT
+=== Model 6b: zero-shot classifier
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 6541.41it/s]
+zero-shot labels {0: 'LABEL_0', 1: 'LABEL_1'}
+=== Reports
+reports written
+=== Summary
+summary written

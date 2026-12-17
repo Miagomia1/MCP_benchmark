@@ -1,0 +1,13 @@
+folder,readme_files,units_found,missing
+E1/benign,197,197,0
+E1/malicious,16,16,0
+E2/benign,213,213,0
+E2/malicious,52,52,0
+E3/benign,456,456,0
+E3/malicious,34,34,0
+E4/benign,20,20,0
+E4/malicious,52,52,0
+E5/benign,197,197,0
+E5/malicious,24,24,0
+E6/benign,72,72,0
+E6/malicious,6,6,0

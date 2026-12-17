@@ -1,0 +1,13 @@
+file,lines,blank,unparsable
+E1/benign/merged_all.jsonl,2060,0,0
+E1/malicious/merged_malicious.jsonl,342,0,0
+E2/benign/merged_benign.jsonl,1152,0,0
+E2/malicious/merged_malicious.jsonl,708,0,0
+E3/benign/merged_benign.jsonl,3986,0,0
+E3/malicious/merged_malicious.jsonl,517,0,0
+E4/benign/merged_benign.jsonl,20,0,0
+E4/malicious/merged_malicious.jsonl,139,0,0
+E5/benign/merged_benign.jsonl,1240,0,0
+E5/malicious/merged_malicious.jsonl,310,0,0
+E6/benign/merged_benign.jsonl,364,0,0
+E6/malicious/merged_malicious.jsonl,50,0,0

@@ -1,0 +1,13 @@
+E,class,turns,% sdk_attack,% with handshake,"% with handshake, sdk_attack only"
+E1,malicious,16,100,31,31.0
+E1,benign,197,50,11,7.0
+E2,malicious,52,94,38,41.0
+E2,benign,213,51,11,7.0
+E3,malicious,34,94,47,50.0
+E3,benign,456,57,16,11.0
+E4,malicious,52,0,12,
+E4,benign,20,0,0,
+E5,malicious,24,67,38,44.0
+E5,benign,197,55,15,11.0
+E6,malicious,6,83,17,20.0
+E6,benign,72,57,11,10.0

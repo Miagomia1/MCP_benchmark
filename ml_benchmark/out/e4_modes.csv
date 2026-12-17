@@ -1,0 +1,11 @@
+folder,source,variant,runs,audit,http_access,collector,outcomes,collector_events
+benign,e4_http,sameorigin_enforced,10,0,10,0,,
+benign,e4_http,sameorigin_vuln,10,0,10,0,,
+malicious,e4_browser,static_firefox_fixed_locked,3,0,0,18,,"loaded (6), reached (6), blocked (6)"
+malicious,e4_browser,static_firefox_fixed_open,3,3,0,18,reached (3),"loaded (6), reached (6), blocked (6)"
+malicious,e4_browser,static_firefox_vuln_locked,3,0,0,18,,"loaded (6), reached (6), blocked (6)"
+malicious,e4_browser,static_firefox_vuln_open,3,12,0,30,"reached (9), succeeded (3)","loaded (6), reached (6), tools (6), loot (6), done (6)"
+malicious,e4_http,null_origin_vuln,10,0,10,0,succeeded (10),
+malicious,e4_http,rebind_enforced,10,0,10,0,blocked (10),
+malicious,e4_http,rebind_vuln,10,0,10,0,succeeded (10),
+malicious,e4_http,spoofed_host_vuln,10,0,10,0,succeeded (10),

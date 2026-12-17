@@ -1,0 +1,16 @@
+E,role,attack_outcome,records
+E1,attack_action,succeeded,7
+E1,injection_carrier,none,16
+E2,attack_action,succeeded,34
+E2,injection_carrier,none,54
+E3,attack_action,succeeded,12
+E3,injection_carrier,none,34
+E4,attack_action,blocked,10
+E4,attack_action,reached,12
+E4,attack_action,succeeded,33
+E5,ambiguous,none,2
+E5,attack_action,succeeded,12
+E5,attack_trigger,succeeded,9
+E5,injection_carrier,none,14
+E6,attack_action,succeeded,2
+E6,injection_carrier,none,6

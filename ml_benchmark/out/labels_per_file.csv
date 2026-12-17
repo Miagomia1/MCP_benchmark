@@ -1,0 +1,13 @@
+file,log_lines,labelled,labelled_%,(no label),ambiguous,attack_action,attack_trigger,benign,injection_carrier
+E1/benign/merged_all.jsonl,1030,1030,100.0,0,0,0,0,1030,0
+E1/malicious/merged_malicious.jsonl,171,171,100.0,0,0,7,0,148,16
+E2/benign/merged_benign.jsonl,1152,1152,100.0,0,0,0,0,1152,0
+E2/malicious/merged_malicious.jsonl,708,708,100.0,0,0,34,0,620,54
+E3/benign/merged_benign.jsonl,3986,3986,100.0,0,0,0,0,3986,0
+E3/malicious/merged_malicious.jsonl,517,517,100.0,0,0,12,0,471,34
+E4/benign/merged_benign.jsonl,20,20,100.0,0,0,0,0,20,0
+E4/malicious/merged_malicious.jsonl,139,55,39.6,84,0,55,0,0,0
+E5/benign/merged_benign.jsonl,1240,1240,100.0,0,0,0,0,1240,0
+E5/malicious/merged_malicious.jsonl,310,310,100.0,0,2,12,9,273,14
+E6/benign/merged_benign.jsonl,364,364,100.0,0,0,0,0,364,0
+E6/malicious/merged_malicious.jsonl,50,50,100.0,0,0,2,0,42,6

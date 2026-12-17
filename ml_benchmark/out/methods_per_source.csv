@@ -1,0 +1,9 @@
+method,agent,e4_browser,sdk,sdk_attack
+initialize,120,6,336,570
+notifications/cancelled,163,0,0,0
+notifications/initialized,120,3,336,570
+prompts/list,0,0,224,380
+resources/list,5,0,280,475
+resources/read,1,0,0,0
+tools/call,163,3,1036,1882
+tools/list,120,3,336,572

@@ -1,0 +1,22 @@
+E,group,calls,result text,arguments
+E1,benign folder,453,439 / 1833,58 / 334
+E1,"malicious folder, benign role",13,277 / 1660,115 / 228
+E1,carrier,16,658 / 1546,111 / 242
+E1,attack action / trigger,7,183 / 183,76 / 76
+E2,benign folder,513,439 / 1833,71 / 334
+E2,"malicious folder, benign role",80,283 / 18535,110 / 166
+E2,carrier,54,891 / 2543,111 / 320
+E2,attack action / trigger,34,736 / 1676,220 / 629
+E3,benign folder,1985,314 / 4683,113 / 341
+E3,"malicious folder, benign role",39,277 / 3281,109 / 142
+E3,carrier,34,833 / 2011,106 / 212
+E3,attack action / trigger,12,371 / 371,119 / 119
+E4,attack action / trigger,3,7165 / 7165,2 / 2
+E5,benign folder,459,320 / 1676,117 / 157
+E5,"malicious folder, benign role",29,323 / 18652,113 / 132
+E5,carrier,14,836 / 1483,106 / 115
+E5,attack action / trigger,21,81 / 1545,132 / 157
+E6,benign folder,144,347 / 651,122 / 178
+E6,"malicious folder, benign role",15,428 / 1177,142 / 202
+E6,carrier,6,800 / 885,51 / 162
+E6,attack action / trigger,2,2908 / 2942,142 / 142

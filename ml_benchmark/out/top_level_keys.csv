@@ -1,0 +1,5 @@
+type,lines,always,sometimes
+audit,9543,"audit_operation_id, client_id, direction, duration_ms, id, integrity, method, outcome, principal, server_id, signature, timestamp, transport","_record_label (8342), _source_file (8342), mcp_name (3936), params (5408), request_id (8074), result (8071), tool_name (3935)"
+collector,84,"_record_label, _source_file, body, host, ts",
+http_access,60,"_record_label, _source_file, action_executed, decision, enforce_origin, forwarded_for, host, marker_served, method, origin, path, reason, remote, rpc_method, status, tool, ts, upstream_host, user_agent",
+label_row,1201,"method, record_id, role, server, tool","attack (23), attack_turn (23), carrier_type (16), caused_by (7), cross_turn (5), outcome (7), rule (23), step (23)"
